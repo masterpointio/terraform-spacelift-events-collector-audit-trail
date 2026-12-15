@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/masterpointio/terraform-spacelift-events-collector-audit-trail/compare/v1.0.0...v1.0.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#33](https://github.com/masterpointio/terraform-spacelift-events-collector-audit-trail/issues/33)) ([9eb2de0](https://github.com/masterpointio/terraform-spacelift-events-collector-audit-trail/commit/9eb2de0303cd3a6241238a53a35eb363f5c5be6b))
+* pin GitHub Actions to commit SHAs (INT-326) ([#21](https://github.com/masterpointio/terraform-spacelift-events-collector-audit-trail/issues/21)) ([58528bd](https://github.com/masterpointio/terraform-spacelift-events-collector-audit-trail/commit/58528bdd2e632859579a9ded5748f5e2758ecd12))
+
 ## 1.0.0 (2025-01-30)
 
 
